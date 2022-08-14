@@ -7,7 +7,7 @@ Aproveitei a oportunidade para além do aprendizado com o Redis, adquirir conhec
 A implementação é simples, no próprio site do [StackExchange.Redis](https://stackexchange.github.io/StackExchange.Redis/) (pacote que base que utilizei) tem alguns exemplos também.
 
 [Gist Example]
-https://gist.github.com/DonPSantos/f6fa749611f78b15800c903312218099
+<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
 
 
 
