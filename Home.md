@@ -9,7 +9,7 @@ A implementação é simples, no próprio site do [StackExchange.Redis](https://
 [Gist Example]
 `<script src="https://gist.github.com/DonPSantos/f6fa749611f78b15800c903312218099.js"></script>`
 
-***
+
 
 # Welcome to the RedisRepository wiki!
 ## Motivation
